@@ -1,24 +1,22 @@
-#EXTM3U <!-- Updated: 2026-12-10 22:17:28 -->
+#EXTM3U <!-- Updated: 2026-12-25 11:04:15 -->
 
 # ═══ Bangladeshi ═══
 #EXTINF:-1 tvg-logo="http://c1live.net/img/channels/somoytv.png" group-title="Bangladeshi",SOMOY TV HD
 http://dvltv.cc:80/Cloud-Onw/Digital-46556/365.m3u8
 #EXTINF:-1 tvg-logo="http://c1live.net/img/channels/ekattortv.png" group-title="Bangladeshi",EKATTOR TV HD
 http://dvltv.cc:80/Cloud-Onw/Digital-46556/364.m3u8
+#EXTINF:-1 tvg-logo="http://c1live.net/img/channels/dbcnews.png" group-title="Bangladeshi",DBC NEWS HD
+http://dvltv.cc:80/Cloud-Onw/Digital-46556/16883.m3u8
+#EXTINF:-1 tvg-logo="http://c1live.net/img/channels/channeli.png" group-title="Bangladeshi",CHANNEL I HD
+http://dvltv.cc:80/Cloud-Onw/Digital-46556/363.m3u8
 #EXTINF:-1 tvg-logo="http://c1live.net/img/channels/jamunatv-logo.png" group-title="Bangladeshi",JAMUNA TV HD
-http://dvltv.cc:80/Cloud-Onw/Digital-46556/69473.m3u8
-#EXTINF:-1 tvg-logo="http://c1live.net/img/channels/nagoriktv.png" group-title="Bangladeshi",NAGARIK TV
-https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8
 #EXTINF:-1 tvg-logo="http://c1live.net/img/channels/gtv.png" group-title="Bangladeshi",GAZI TV
 http://dvltv.cc:80/Cloud-Onw/Digital-46556/374.m3u8
 #EXTINF:-1 tvg-logo="http://c1live.net/img/channels/maasranga.png" group-title="Bangladeshi",MAASRANGA TV HD
 https://mtv.sunplex.live/MAASRANGA/index.m3u8
 #EXTINF:-1 tvg-logo="http://c1live.net/img/channels/deeptotv.png" group-title="Bangladeshi",DEEPTO TV
 https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8
-#EXTINF:-1 tvg-logo="http://c1live.net/img/channels/ekusheytv.png" group-title="Bangladeshi",EKUSHEY TV
-https://tvsen7.aynaott.com/zY3hJ7pQ2vM5gD8s/index.m3u8?e=1784102658&u=ee5437a7-c16b-4700-b317-a41b77
-#EXTINF:-1 tvg-logo="http://c1live.net/img/channels/rtv.png" group-title="Bangladeshi",RTV HD
-https://tvsen5.aynaott.com/ba47dHpDk3Se/index.m3u8
 #EXTINF:-1 tvg-logo="http://c1live.net/img/channels/NDTV.png" group-title="Bangladeshi",NDTV
 https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679-b/ndtvindia/master.m3u8
 #EXTINF:-1 tvg-logo="http://c1live.net/img/channels/star news.jpeg" group-title="Bangladeshi",STAR NEWS
@@ -27,10 +25,10 @@ http://dvltv.cc:80/Cloud-Onw/Digital-46556/175336.m3u8
 # ═══ Kolkata ═══
 #EXTINF:-1 tvg-logo="http://c1live.net/img/channels/starjalshahd.png" group-title="Kolkata",STAR JALSHA HD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
-#EXTINF:-1 tvg-logo="http://c1live.net/img/channels/zeebanglahd.png" group-title="Kolkata",ZEE BANGLA HD
-https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b2628000.m3u8
 #EXTINF:-1 tvg-logo="http://c1live.net/img/channels/sonyaath.png" group-title="Kolkata",SONY AATH
 http://dvltv.cc:80/Cloud-Onw/Digital-46556/161685.m3u8
+#EXTINF:-1 tvg-logo="http://c1live.net/img/channels/zeebanglahd.png" group-title="Kolkata",ZEE BANGLA HD
+https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b2628000.m3u8
 #EXTINF:-1 tvg-logo="http://c1live.net/img/channels/colorsbanglahd.png" group-title="Kolkata",COLORS BANGLA HD
 http://dvltv.cc:80/Cloud-Onw/Digital-46556/453.m3u8
 
@@ -53,12 +51,12 @@ http://dvltv.cc:80/Cloud-Onw/Digital-46556/142365.m3u8
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8
 
 # ═══ English ═══
-#EXTINF:-1 tvg-logo="http://c1live.net/img/channels/starmovies.png" group-title="English",STAR MOVIES HD
-http://dvltv.cc:80/Cloud-Onw/Digital-46556/541.m3u8
-#EXTINF:-1 tvg-logo="http://c1live.net/img/channels/History TV HD.png" group-title="English",HISTORY TV HD
-http://dvltv.cc:80/Cloud-Onw/Digital-46556/179129.m3u8
 #EXTINF:-1 tvg-logo="http://c1live.net/img/channels/stargoldhd.png" group-title="English",STAR GOLD HD
 http://dvltv.cc:80/Cloud-Onw/Digital-46556/495.m3u8
+#EXTINF:-1 tvg-logo="http://c1live.net/img/channels/starmovies.png" group-title="English",STAR MOVIES HD
+http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98842.ts
+#EXTINF:-1 tvg-logo="http://c1live.net/img/channels/History TV HD.png" group-title="English",HISTORY TV HD
+http://dvltv.cc:80/Cloud-Onw/Digital-46556/179129.m3u8
 #EXTINF:-1 tvg-logo="http://c1live.net/img/channels/CNN Logo.png" group-title="English",CNN
 http://dvltv.cc:80/Cloud-Onw/Digital-46556/2131.m3u8
 #EXTINF:-1 tvg-logo="http://c1live.net/img/channels/Al Jazeera HD.png" group-title="English",AL JAZEERA HD
@@ -67,32 +65,32 @@ https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 # ═══ Sports ═══
 #EXTINF:-1 tvg-logo="http://c1live.net/img/channels/starsports1hd.png" group-title="Sports",STAR SPORTS 1 HD
 http://dvltv.cc:80/Cloud-Onw/Digital-46556/398.m3u8
-#EXTINF:-1 tvg-logo="http://c1live.net/img/channels/T-SPORTS-HD.png" group-title="Sports",T SPORTS HD
-http://dvltv.cc:80/Cloud-Onw/Digital-46556/409.m3u8
 #EXTINF:-1 tvg-logo="http://c1live.net/img/channels/Sony-sports-Ten-1.png" group-title="Sports",SONY SPORTS 1
 http://dvltv.cc:80/Cloud-Onw/Digital-46556/404.m3u8
 #EXTINF:-1 tvg-logo="http://c1live.net/img/channels/Sony-sports-Ten-2.png" group-title="Sports",SONY SPORTS 2
 http://dvltv.cc:80/Cloud-Onw/Digital-46556/405.m3u8
+#EXTINF:-1 tvg-logo="http://c1live.net/img/channels/T-SPORTS-HD.png" group-title="Sports",T SPORTS HD
+http://dvltv.cc:80/Cloud-Onw/Digital-46556/409.m3u8
 #EXTINF:-1 tvg-logo="http://c1live.net/img/channels/starsports2hd.png" group-title="Sports",STAR SPORTS 2 HD
 http://dvltv.cc:80/Cloud-Onw/Digital-46556/399.m3u8
 #EXTINF:-1 tvg-logo="http://c1live.net/img/channels/Sony-sports-Ten-3.png" group-title="Sports",SONY SPORTS 3
 http://dvltv.cc:80/Cloud-Onw/Digital-46556/406.m3u8
 #EXTINF:-1 tvg-logo="http://c1live.net/img/channels/Sony-sports-Ten-5.png" group-title="Sports",SONY SPORTS 5
 http://dvltv.cc:80/Cloud-Onw/Digital-46556/407.m3u8
+#EXTINF:-1 tvg-logo="http://c1live.net/img/channels/ASportsLogo.png" group-title="Sports",A SPORTS HD
+http://dvltv.cc:80/Cloud-Onw/Digital-46556/945.m3u8
 #EXTINF:-1 tvg-logo="http://c1live.net/img/channels/starsportsselect2hd.png" group-title="Sports",STAR SPORTS SELECT 2 HD
 http://dvltv.cc:80/play/2CtXdJXYL8YcH85QAeilpTgRGr8cdnOHfOa4_IkrDidW4jFT4_pWp083AZTNYIHB/m3u8
-#EXTINF:-1 tvg-logo="http://c1live.net/img/channels/Untitled (400 x 226 px) (8).png" group-title="Sports",BEIN SPORTS 1
-http://27.124.71.27/beIN_Sports_1/index.m3u8#skym3u.dev
 #EXTINF:-1 tvg-logo="http://c1live.net/img/channels/starsportsselect1hd.png" group-title="Sports",STAR SPORTS SELECT 1 HD
 http://dvltv.cc:80/Cloud-Onw/Digital-46556/403.m3u8
 #EXTINF:-1 tvg-logo="http://c1live.net/img/channels/tensports.png" group-title="Sports",TEN SPORTS HD
 http://dvltv.cc:80/Cloud-Onw/Digital-46556/1473.m3u8
 #EXTINF:-1 tvg-logo="http://c1live.net/img/channels/starsports3.png" group-title="Sports",STAR SPORTS 3
 http://dvltv.cc:80/Cloud-Onw/Digital-46556/400.m3u8
-#EXTINF:-1 tvg-logo="http://c1live.net/img/channels/beinsportsusa2.png" group-title="Sports",BEIN SPORTS USA
-http://dvltv.cc:80/Cloud-Onw/Digital-46556/142649.m3u8
 #EXTINF:-1 tvg-logo="http://c1live.net/img/channels/Telemundo Boston 2.png" group-title="Sports",TELEMUNDO BOSTON
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master_720.m3u8
+#EXTINF:-1 tvg-logo="http://c1live.net/img/channels/beinsportsusa2.png" group-title="Sports",BEIN SPORTS USA
+http://dvltv.cc:80/Cloud-Onw/Digital-46556/142649.m3u8
 #EXTINF:-1 tvg-logo="http://c1live.net/img/channels/A sports HD.png" group-title="Sports",A-SPORTS-HD-2
 http://dvltv.cc:80/Cloud-Onw/Digital-46556/945.m3u8
 #EXTINF:-1 tvg-logo="http://c1live.net/img/channels/Untitled (400 x 226 px).png" group-title="Sports",BEIN SPORTS XTRA-2
